@@ -1,0 +1,14 @@
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\bin\Debug\net9.0\nullable-start.exe
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\bin\Debug\net9.0\nullable-start.deps.json
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\bin\Debug\net9.0\nullable-start.runtimeconfig.json
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\bin\Debug\net9.0\nullable-start.dll
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\bin\Debug\net9.0\nullable-start.pdb
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\nullable-start.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\nullable-start.AssemblyInfoInputs.cache
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\nullable-start.AssemblyInfo.cs
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\nullable-start.csproj.CoreCompileInputs.cache
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\nullable-start.dll
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\refint\nullable-start.dll
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\nullable-start.pdb
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\nullable-start.genruntimeconfig.cache
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\nullable-start\obj\Debug\net9.0\ref\nullable-start.dll
