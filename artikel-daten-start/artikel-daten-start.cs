@@ -71,7 +71,7 @@ namespace ArtikelDaten
             Console.WriteLine($"Masse:               {masse} kg");
             Console.WriteLine($"Farbe:               {farbe}");
             Console.WriteLine($"Hersteller:          {hersteller}");
-            Console.WriteLine("=============================================");
+            Console.WriteLine("==============================================");
         }
     }
 }

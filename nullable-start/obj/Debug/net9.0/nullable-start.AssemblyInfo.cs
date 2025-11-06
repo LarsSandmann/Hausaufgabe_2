@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("nullable-start")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cc8c16644234640df81bc171689e930f971b49f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("nullable-start")]
 [assembly: System.Reflection.AssemblyTitleAttribute("nullable-start")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

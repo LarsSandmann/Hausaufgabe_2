@@ -12,3 +12,4 @@ C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in d
 C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\numeric-ranges-start\obj\Debug\net8.0\numeric-ranges-start.pdb
 C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\numeric-ranges-start\obj\Debug\net8.0\numeric-ranges-start.genruntimeconfig.cache
 C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\numeric-ranges-start\obj\Debug\net8.0\ref\numeric-ranges-start.dll
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\numeric-ranges-start\obj\Debug\net8.0\numeric-ranges-start.sourcelink.json

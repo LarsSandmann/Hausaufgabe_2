@@ -12,3 +12,4 @@ C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in d
 C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\artikel-daten-start\obj\Debug\net9.0\artikel-daten-start.pdb
 C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\artikel-daten-start\obj\Debug\net9.0\artikel-daten-start.genruntimeconfig.cache
 C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\artikel-daten-start\obj\Debug\net9.0\ref\artikel-daten-start.dll
+C:\Users\Lars Sandmann\Desktop\Duales Studium WI\1. Semester\05_Einführung in die Programmierung\20251030\1.02-dataTypes\homework\artikel-daten-start\obj\Debug\net9.0\artikel-daten-start.sourcelink.json

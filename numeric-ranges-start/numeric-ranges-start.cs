@@ -7,9 +7,9 @@ namespace numeric_ranges_start
         static void Main(string[] args)
         {
             Console.WriteLine("Range of numeric types in C#");
-            Console.WriteLine("---------------------------------------------------------------");
+            Console.WriteLine("------------------------------------------------------------------------");
             Console.WriteLine("{0,-10} {1,30} {2,30}", "Typ", "Min Value", "Max Value");
-            Console.WriteLine("---------------------------------------------------------------");
+            Console.WriteLine("------------------------------------------------------------------------");
 
             // Ganze Zahlen
             Console.WriteLine("{0,-10} {1,30} {2,30}", "byte", byte.MinValue, byte.MaxValue);
@@ -33,7 +33,7 @@ namespace numeric_ranges_start
             Console.WriteLine("{0,-20} {1,30:E5}", "float.Epsilon", float.Epsilon);
             Console.WriteLine("{0,-20} {1,30:E5}", "double.Epsilon", double.Epsilon);
 
-            Console.WriteLine("---------------------------------------------------------------");
+            Console.WriteLine("------------------------------------------------------------------------");
             Console.WriteLine("End of numeric ranges output");
         }
     }
