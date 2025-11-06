@@ -21,18 +21,19 @@ namespace ArtikelDaten
             // eigene Variablen
             string farbe;
             string hersteller;
+            string bestelldatum;
 
             // Dateneingabe durch den Benutzer
             Console.Write("Artikelnummer: ");
             artikelNummer = Convert.ToInt32(Console.ReadLine());
 
             Console.Write("Artikelname: ");
-            artikelName = Console.ReadLine();
+            artikelName = Console.ReadLine()!;
 
             Console.Write("Warengruppe: ");
-            warengruppe = Console.ReadLine();
+            warengruppe = Console.ReadLine()!;
 
-            Console.Write("Einzelpreis (€): ");
+            Console.Write("Einzelpreis (EUR): ");
             einzelpreis = Convert.ToDouble(Console.ReadLine());
 
             Console.Write("Verfügbare Menge: ");
@@ -54,23 +55,27 @@ namespace ArtikelDaten
             masse = Convert.ToDouble(Console.ReadLine());
 
             Console.Write("Farbe: ");
-            farbe = Console.ReadLine();
+            farbe = Console.ReadLine()!;
 
             Console.Write("Hersteller: ");
-            hersteller = Console.ReadLine();
+            hersteller = Console.ReadLine()!;
+
+            Console.Write("Bestelldatum (TT.MM.JJJJ): ");
+            bestelldatum = Console.ReadLine()!;
 
             // Formatierte Ausgabe der Artikeldaten
             Console.WriteLine("\n================ ARTIKELDATEN ================");
             Console.WriteLine($"Artikelnummer:       {artikelNummer}");
             Console.WriteLine($"Artikelname:         {artikelName}");
             Console.WriteLine($"Warengruppe:         {warengruppe}");
-            Console.WriteLine($"Einzelpreis:         {einzelpreis:F2} €");
+            Console.WriteLine($"\nEinzelpreis:         {einzelpreis:F2} EUR");
             Console.WriteLine($"Menge verfügbar:     {mengeVerfuegbar}");
             Console.WriteLine($"Menge bestellt:      {mengeBestellt}");
             Console.WriteLine($"Maße (LxBxH):        {laenge} x {breite} x {hoehe} cm");
             Console.WriteLine($"Masse:               {masse} kg");
-            Console.WriteLine($"Farbe:               {farbe}");
+            Console.WriteLine($"\nFarbe:               {farbe}");
             Console.WriteLine($"Hersteller:          {hersteller}");
+            Console.WriteLine($"Bestelldatum:        {bestelldatum}");
             Console.WriteLine("==============================================");
         }
     }
