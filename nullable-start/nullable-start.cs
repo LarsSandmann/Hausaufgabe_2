@@ -7,8 +7,8 @@ namespace NullableApp
         static void Main(string[] args)
         {
             // Variablen deklarieren (jetzt nullable)
-            string name;
-            string alter_eingabe;
+            string? name;
+            string? alter_eingabe;
             int? alter = null;
             double? gehalt = null;
 
@@ -20,11 +20,11 @@ namespace NullableApp
             Console.Write("Name: ");
             name = Console.ReadLine();
 
-            Console.Write("Alter (optional): ");
+            Console.Write("Alter: ");
             alter_eingabe = Console.ReadLine();
 
-            Console.Write("Gehaltswunsch (optional): ");
-            string gehaltEingabe = Console.ReadLine();
+            Console.Write("Gehaltswunsch: ");
+            string? gehaltEingabe = Console.ReadLine();
 
             // Konvertierung der Eingaben
             if (int.TryParse(alter_eingabe, out int alterWert))
@@ -47,7 +47,7 @@ namespace NullableApp
                 Console.WriteLine("Alter: keine Eingabe");
 
             if (gehalt.HasValue)
-                Console.WriteLine($"Gehaltswunsch: {gehalt:F2} €");
+                Console.WriteLine($"Gehaltswunsch: {gehalt:F2} EUR");
             else
                 Console.WriteLine("Gehaltswunsch: keine Eingabe");
 
